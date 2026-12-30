@@ -16,7 +16,7 @@ Feign Death does not trigger an alert.
 
 ## Healer drinking alert
 
-When the healer in your group starts to drink, the addon prints their name in class color to chat, for example `Jaina (Healer) is drinking.`, and plays Millhouse Manastorm's drinking line. The alert comes once per drink, and only when you are out of combat.
+When the healer in your group starts to drink, the addon prints their name in class color to chat, for example `Jaina (Healer) is drinking.`, and plays Millhouse Manastorm's drinking line. The alert comes once per drink, and only when you are out of combat. The undead racial Cannibalize counts as drinking.
 
 ## Leave alert
 

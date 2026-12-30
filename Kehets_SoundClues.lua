@@ -67,7 +67,7 @@ SoundClues:RegisterMessageTypes({
     },
     drinking = {
         name = "Healer starts to drink",
-        desc = "The line and Millhouse Manastorm's drinking line when the healer starts to drink, while you are out of combat.",
+        desc = "The line and Millhouse Manastorm's drinking line when the healer starts to drink or cannibalize, while you are out of combat.",
         order = 7,
         sound = { file = 555334 }, -- sound/creature/millhousemanastorm/tempest_millhouse_drinks01.ogg
     },
@@ -83,7 +83,8 @@ local DEATH_TYPES = {
 local DRINK_SPELL_ID = {
     10250, 25696, 26261, 26402, 26473, 26475, 30024, 46755, 57073, 61830, 64356, 66041, 69176, 72623, 87958, 87959,
     92736, 92797, 92800, 92803, 104262, 104269, 105230, 105590, 114731, 130335, 130336, 130337, 130338, 130339,
-    130340, 130341, 1216892, 43155, 118359, 104270
+    130340, 130341, 1216892, 43155, 118359, 104270,
+    20578, -- Cannibalize, the undead racial, which restores mana like a drink
 }
 
 -- WoW: Forever hands out secret values that addons cannot compare, and has no issecretvalue on the other clients
