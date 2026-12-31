@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/Kehet/Kehets_SoundClues/compare/1.7.0...1.8.0) (2026-12-31)
+
+
+### Features
+
+* count Cannibalize as healer drinking ([#31](https://github.com/Kehet/Kehets_SoundClues/issues/31)) ([fe8c715](https://github.com/Kehet/Kehets_SoundClues/commit/fe8c715519e6767eb173c30ad8c818a2ce7383dc))
+
 ## [1.7.0](https://github.com/Kehet/Kehets_SoundClues/compare/1.6.0...1.7.0) (2026-11-15)
 
 
